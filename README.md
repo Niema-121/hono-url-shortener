@@ -1,9 +1,6 @@
 # hono-url-shortener
 
-A URL shortener API + frontend built with [Hono](https://hono.dev).
-# URL Shortener
-
-A small Hono app that creates short links, redirects them, and tracks click counts. Links live in
+A small [Hono](https://hono.dev) app that creates short links, redirects them, and tracks click counts. Links live in
 memory, so restarting the server clears them.
 
 ## Run
